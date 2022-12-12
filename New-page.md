@@ -1,0 +1,1 @@
+This is another page, can I link easily from one to the other?
